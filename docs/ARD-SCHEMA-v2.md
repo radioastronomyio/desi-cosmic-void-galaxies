@@ -1,3 +1,12 @@
+<!--
+---
+title: "DESI DR1 Analysis-Ready Dataset Schema v2.0"
+tags:
+  - type: specification
+  - domain: catalog
+  - phase: ard
+---
+-->
 # DESI DR1 Analysis-Ready Dataset Schema v2.0
 
 **Status**: Validated  

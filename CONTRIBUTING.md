@@ -1,3 +1,11 @@
+<!--
+---
+title: "Contributing"
+tags:
+  - type: guide
+  - domain: documentation
+---
+-->
 # Contributing
 
 Thank you for considering contributing to this project. These guidelines help keep things organized and consistent.

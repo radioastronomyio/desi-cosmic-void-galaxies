@@ -1,3 +1,11 @@
+<!--
+---
+title: "AGENTS.md"
+tags:
+  - type: guide
+  - domain: documentation
+---
+-->
 # AGENTS.md
 
 Entry point for AI coding agents working on this repository.

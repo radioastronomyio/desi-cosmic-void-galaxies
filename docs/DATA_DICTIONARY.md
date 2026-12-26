@@ -1,3 +1,11 @@
+<!--
+---
+title: "Data Dictionary: DESI Cosmic Void Galaxy Catalog v1.0"
+tags:
+  - type: reference
+  - domain: catalog
+---
+-->
 # Data Dictionary: DESI Cosmic Void Galaxy Catalog v1.0
 
 ## Table of Contents

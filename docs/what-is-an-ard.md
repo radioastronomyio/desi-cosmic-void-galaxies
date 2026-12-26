@@ -8,8 +8,8 @@ version: "1.0"
 status: "Active"
 tags:
   - type: reference
-  - domain: ard
-  - audience: all
+  - domain: documentation
+  - phase: ard
 related_documents:
   - "[ARD Specification](https://github.com/vintagedon/analysis-ready-datasets)"
   - "[DESI ARD Implementation](../README.md)"

@@ -1,3 +1,11 @@
+<!--
+---
+title: "Data Infrastructure Reference"
+tags:
+  - type: reference
+  - domain: infrastructure
+---
+-->
 # Data Infrastructure Reference
 
 This project uses shared research infrastructure on the radioastronomy.io cluster. This document provides connection details and usage patterns.

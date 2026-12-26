@@ -7,10 +7,8 @@ date: "YYYY-MM-DD"
 version: "1.0"
 status: "Complete|In Progress|Blocked"
 tags:
-  - type: worklog
-  - domain: [void-science/data-engineering/ml-enrichment]
-  - phase: [acquisition/validation/enrichment/materialization]
-  - tech: [python/postgresql/fits/parquet]
+  - type: specification
+  - domain: documentation
 related_documents:
   - "[Previous Phase](../NN-previous/README.md)"
   - "[Next Phase](../NN-next/README.md)"

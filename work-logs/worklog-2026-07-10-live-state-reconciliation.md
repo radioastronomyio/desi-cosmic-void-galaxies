@@ -6,9 +6,9 @@ date: "2026-07-10"
 version: "1.0"
 status: "Complete"
 tags:
-  - type: worklog
-  - domain: [astronomy, data-engineering, documentation]
-  - tech: [postgresql, parquet, bash]
+  - type: reference
+  - domain: documentation
+  - tech: [postgresql, parquet]
 ---
 
 # DESI Void-Galaxy Live-State Reconciliation

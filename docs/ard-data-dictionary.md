@@ -1,3 +1,12 @@
+<!--
+---
+title: "DESI DR1 ARD Data Dictionary v2.0"
+tags:
+  - type: reference
+  - domain: catalog
+  - phase: ard
+---
+-->
 # DESI DR1 ARD Data Dictionary v2.0
 
 Status: Validated  

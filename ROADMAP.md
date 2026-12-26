@@ -1,3 +1,11 @@
+<!--
+---
+title: "DESI DR1 Analysis-Ready Dataset \u2014 Project Roadmap"
+tags:
+  - type: reference
+  - domain: documentation
+---
+-->
 # DESI DR1 Analysis-Ready Dataset — Project Roadmap
 
 Last Updated: 2025-12-28  
