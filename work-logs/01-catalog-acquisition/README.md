@@ -7,10 +7,10 @@ date: "2025-07-14"
 version: "1.0"
 status: "Complete"
 tags:
-  - type: worklog
-  - domain: data-engineering
-  - phase: acquisition
-  - tech: [python, postgresql, fits, astropy]
+  - type: reference
+  - domain: catalog
+  - tech: postgresql
+  - phase: phase-01
 related_documents:
   - "[Next Phase](../02-catalog-validation/README.md)"
   - "[Data Dictionary](../../docs/DATA_DICTIONARY.md)"

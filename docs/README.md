@@ -7,8 +7,9 @@ date: "2025-12-28"
 version: "3.0"
 status: "Active"
 tags:
-  - type: directory-readme
+  - type: reference
   - domain: documentation
+  - phase: ard
 ---
 -->
 

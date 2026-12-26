@@ -1,3 +1,11 @@
+<!--
+---
+title: "Contributor Covenant Code of Conduct"
+tags:
+  - type: reference
+  - domain: documentation
+---
+-->
 # Contributor Covenant Code of Conduct
 
 ## Our Pledge

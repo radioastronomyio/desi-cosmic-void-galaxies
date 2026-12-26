@@ -7,9 +7,8 @@ date: "YYYY-MM-DD"
 version: "1.0"
 status: "Active"
 tags:
-  - type: directory-readme
-  - domain: [void-science/data-engineering/ml-enrichment]
-  - phase: [acquisition/validation/enrichment/materialization]
+  - type: specification
+  - domain: documentation
 ---
 -->
 

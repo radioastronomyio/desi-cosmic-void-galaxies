@@ -1,3 +1,11 @@
+<!--
+---
+title: "Security Policy"
+tags:
+  - type: reference
+  - domain: documentation
+---
+-->
 # Security Policy
 
 ## Supported Versions

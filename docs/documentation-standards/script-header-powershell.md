@@ -1,3 +1,11 @@
+<!--
+---
+title: "PowerShell Script Header Template"
+tags:
+  - type: specification
+  - domain: documentation
+---
+-->
 # PowerShell Script Header Template
 
 > Template Version: 1.0  

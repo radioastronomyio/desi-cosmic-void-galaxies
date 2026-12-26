@@ -7,10 +7,10 @@ date: "2025-08-05"
 version: "1.0"
 status: "Complete"
 tags:
-  - type: worklog
-  - domain: data-engineering
-  - phase: validation
-  - tech: [python, postgresql, matplotlib]
+  - type: reference
+  - domain: validation
+  - tech: postgresql
+  - phase: phase-02
 related_documents:
   - "[Previous Phase](../01-catalog-acquisition/README.md)"
   - "[Next Phase](../03-spectral-tile-pipeline/README.md)"
@@ -155,3 +155,7 @@ related_documents:
 | Compute | proj-dp01 (validation scripts), proj-pg01 (queries) |
 | Data Location | PostgreSQL on proj-pg01 |
 | Date Range | 2025-08-04 to 2025-08-05 |
+
+## Directory guide
+
+[SQL queries](sql/README.md)

@@ -1,3 +1,11 @@
+<!--
+---
+title: "Repository Tree: _project-template"
+tags:
+  - type: data-manifest
+  - domain: documentation
+---
+-->
 # Repository Tree: _project-template
 **Generated:** 2025-10-26 18:47:07  
 **Type:** Directories and Files  

@@ -7,8 +7,8 @@ date: "2025-12-27"
 version: "1.0"
 status: "Active"
 tags:
-  - type: directory-readme
-  - domain: data-engineering
+  - type: reference
+  - domain: catalog
 ---
 -->
 

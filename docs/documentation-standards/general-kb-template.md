@@ -7,10 +7,8 @@ date: "YYYY-MM-DD"
 version: "1.0"
 status: "Draft|Active|Archived"
 tags:
-  - type: [guide/reference/specification/report]
-  - domain: [void-science/data-engineering/ml-enrichment]
-  - tech: [python/postgresql/fits/parquet]
-  - audience: [researchers/engineers/all]
+  - type: specification
+  - domain: documentation
 related_documents:
   - "[Related Doc](path/to/doc.md)"
 ---
