@@ -7,9 +7,9 @@ date: "2025-12-27"
 version: "0.1"
 status: "In Progress"
 tags:
-  - type: directory-readme
-  - domain: data-engineering
-  - phase: materialization
+  - type: reference
+  - domain: catalog
+  - phase: ard
 ---
 -->
 

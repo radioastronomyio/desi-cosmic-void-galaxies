@@ -7,9 +7,10 @@ date: "2026-03-29"
 version: "3.1"
 status: "Active"
 tags:
-  - type: project-root
-  - domain: [ard, void-science, data-engineering]
-  - tech: [python, postgresql, parquet, desi]
+  - type: reference
+  - domain: catalog
+  - tech: [postgresql, parquet]
+  - phase: ard
 related_documents:
   - "[ARD Specification](https://github.com/radioastronomyio/analysis-ready-dataset)"
   - "[QSO Anomaly Detection](https://github.com/radioastronomyio/desi-qso-anomaly-detection)"
@@ -299,3 +300,7 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 ---
 
 Last Updated: 2026-03-29 | Current Phase: ARD Foundations Complete, VAC ETL Sprint Next
+
+## Directory guide
+
+[Editor settings](.vscode/README.md) · [Data](data/README.md) · [Documentation](docs/README.md)

@@ -7,7 +7,7 @@ date: "2025-12-28"
 version: "2.0"
 status: "Active"
 tags:
-  - type: directory-readme
+  - type: reference
   - domain: documentation
 ---
 -->

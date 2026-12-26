@@ -7,10 +7,10 @@ date: "2025-09-03"
 version: "1.0"
 status: "Complete"
 tags:
-  - type: worklog
-  - domain: data-engineering
-  - phase: acquisition
-  - tech: [python, parquet, s3, fits, boto3]
+  - type: reference
+  - domain: spectral
+  - tech: parquet
+  - phase: phase-03
 related_documents:
   - "[Previous Phase](../02-catalog-validation/README.md)"
   - "[Next Phase](../04-ard-materialization/README.md)"

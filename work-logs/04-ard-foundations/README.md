@@ -7,10 +7,10 @@ date: "2025-12-28"
 version: "2.0"
 status: "Complete"
 tags:
-  - type: worklog
-  - domain: [documentation, schema-design, planning]
-  - phase: foundations
-  - tech: [python, markdown, postgresql]
+  - type: reference
+  - domain: documentation
+  - tech: postgresql
+  - phase: ard
 related_documents:
   - "[Previous Phase](../03-spectral-tile-pipeline/README.md)"
   - "[ARD Schema v2.0](../../docs/ARD-SCHEMA-v2.md)"
